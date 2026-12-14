@@ -4,7 +4,7 @@
 
 Archived reconstruction of the Stinson Breast Reduction page captured on November 1, 2020.
 
-**Click <a href="https://adevnameddell.github.io/grademyteacher.net/" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
+**Click <a href="https://adevnameddell.github.io/stinsonbreastreduction.com/" target="_blank" rel="noopener noreferrer">here</a> to see the site online**
 
 The aim is to retain the original presentation, content, imagery, navigation, and overall layout while keeping recovered assets available locally where possible.
 
