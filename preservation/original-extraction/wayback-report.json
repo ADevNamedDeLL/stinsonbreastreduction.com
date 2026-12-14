@@ -1,0 +1,14 @@
+{
+  "expected": 39,
+  "downloaded": 39,
+  "failed": 0,
+  "digest_verified": 39,
+  "digest_unavailable": 0,
+  "digest_failed": 0,
+  "external_captures": 0,
+  "missing_for_snapshot_strategy": [],
+  "missing_resources": 40,
+  "warc_records": 0,
+  "failures": [],
+  "integrity_failures": []
+}
