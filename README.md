@@ -1,4 +1,4 @@
-![Stinson Breast Reduction — Website](images/breastreduction_1_text.png)
+![Stinson Breast Reduction — Website](images/site.png)
 
 # Stinson Breast Reduction
 
