@@ -18,7 +18,7 @@ The aim is to retain the original presentation, content, imagery, navigation, an
 
 The original page content, layout, and visual styling have been retained. A preservation disclaimer footer was added below the original page. The original linked sites and mail link remain as authored in the archived page; they have not been replaced with invented destinations.
 
-## Run locally
+## Or Run locally
 
 Open `index.html` in a browser, or run a local server from this directory:
 
